@@ -1,0 +1,30 @@
+{
+    "Christian": {
+        "nombre": "Christian",
+        "edad": 20,
+        "peso": 100.0,
+        "altura": 190.0,
+        "nivel": "avanzado"
+    },
+    "Ivan": {
+        "nombre": "Ivan",
+        "edad": 21,
+        "peso": 70.0,
+        "altura": 168.0,
+        "nivel": "principiante"
+    },
+    "Juan Jose": {
+        "nombre": "Juan Jose",
+        "edad": 19,
+        "peso": 80.0,
+        "altura": 180.0,
+        "nivel": "avanzado"
+    },
+    "Nestor": {
+        "nombre": "Nestor",
+        "edad": 32,
+        "peso": 96.0,
+        "altura": 182.0,
+        "nivel": "principiante"
+    }
+}
