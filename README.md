@@ -32,10 +32,12 @@ gymtracker/
 
 ## Cómo ejecutarlo
 ```bash
+git clone https://github.com/papossa06/gymtrack.git
+cd gymtrack/gymtrack
 pip install customtkinter matplotlib numpy
 python main.py
 ```
-Ejecútalo desde la carpeta raíz del proyecto, porque los datos se leen con rutas relativas.
+Ejecútalo desde esa carpeta, porque los datos se leen con rutas relativas.
 
 ## Conceptos aplicados
 - Clase base abstracta (`AnalizadorBase`) de la que heredan los tres analizadores
